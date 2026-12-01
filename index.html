@@ -822,6 +822,7 @@ const HOUSE = {
 /* ═══════════════════════════════════════════════════════════
    2 · THE MENU
    prep → realistic waiting time in minutes, per dish
+   price → realistic Malaysian Ringgit (RM) menu price
    ═══════════════════════════════════════════════════════════ */
 const SECTIONS = [
   { id:'breakfast', numeral:'I',   title:'Breakfast & Brunch', note:'Served whenever you wake up' },
@@ -845,124 +846,124 @@ const SECTIONS = [
 const DISHES = [
   /* ── I · Breakfast & Brunch ─────────────────────────── */
   { id:'french-toast', cat:'breakfast', prep:12,
-    name:'Sweet Morning French Toast', price:'1 kiss',
+    name:'Sweet Morning French Toast', price:'RM 25',
     desc:'Thick brioche soaked in vanilla egg custard and pan-seared until golden. Strawberries, banana, a thread of honey and icing sugar snow.',
     img:'images/french-toast.jpg' },
 
   { id:'breakfast-plate', cat:'breakfast', prep:15,
-    name:'The Classic Breakfast Plate', price:'2 hugs',
+    name:'The Classic Breakfast Plate', price:'RM 35',
     desc:'Creamy scrambled eggs, chicken sausage, buttered toast, hash browns, and a proper cup of coffee made the way you like it.',
     img:'images/breakfast-plate.jpg' },
 
   { id:'tamago-sando', cat:'breakfast', prep:8,
-    name:'Japanese Egg Sandwich', price:'1 kiss',
+    name:'Japanese Egg Sandwich', price:'RM 18',
     desc:'Soft egg mayo folded between pillowy white bread, crusts trimmed, cut neatly on the diagonal. Served with a glass of cold milk.',
     img:'images/tamago-sando.jpg' },
 
   { id:'strawberry-pancakes', cat:'breakfast', prep:12,
-    name:'Strawberry Pancake Stack', price:'2 hugs',
+    name:'Strawberry Pancake Stack', price:'RM 28',
     desc:'Fluffy pancakes layered with fresh strawberries, honey and whipped cream. Best eaten before the cream slides off.',
     img:'images/strawberry-pancakes.jpg' },
 
   /* ── II · Main Courses ──────────────────────────────── */
   { id:'garlic-chicken-pasta', cat:'dinner', prep:20,
-    name:'Creamy Garlic Mushroom Chicken Pasta', price:'3 kisses',
+    name:'Creamy Garlic Mushroom Chicken Pasta', price:'RM 35',
     desc:'Pan-seared chicken and mushrooms folded through a garlicky parmesan cream, finished with cracked pepper. Warm garlic bread on the side, for the sauce you will inevitably leave behind.',
     img:'images/garlic-chicken-pasta.jpg',
     flag:"Chef's Signature", featured:true },
 
   { id:'teriyaki-bowl', cat:'dinner', prep:18,
-    name:'Tokyo Teriyaki Chicken Bowl', price:'2 hugs',
+    name:'Tokyo Teriyaki Chicken Bowl', price:'RM 26',
     desc:'Glazed chicken over warm rice with a soft-boiled egg, blanched broccoli and toasted sesame. Sweet, savoury, quietly comforting.',
     img:'images/teriyaki-bowl.jpg' },
 
   { id:'chicken-chop', cat:'dinner', prep:22,
-    name:'Chicken Chop à la Maison', price:'2 hugs',
+    name:'Chicken Chop à la Maison', price:'RM 26',
     desc:'Pan-seared chicken chop under black pepper or mushroom sauce, with mashed potatoes and buttered vegetables.',
     img:'images/chicken-chop.jpg' },
 
   { id:'japanese-curry', cat:'dinner', prep:25,
-    name:'Japanese Comfort Curry', price:'1 hug',
+    name:'Japanese Comfort Curry', price:'RM 28',
     desc:'Slow-simmered curry with chicken, carrot and potato. Rice beneath, a sunny-side-up egg on top. Made for rainy evenings.',
     img:'images/japanese-curry.jpg' },
 
   /* ── III · Light Bites ──────────────────────────────── */
   { id:'tuna-melt', cat:'light', prep:10,
-    name:'Tuna Melt Sandwich', price:'on the house',
+    name:'Tuna Melt Sandwich', price:'RM 24',
     desc:'Tuna and mayonnaise under melted cheese on toasted bread, with potato wedges on the side.',
     img:'images/tuna-melt.jpg' },
 
   { id:'quesadilla', cat:'light', prep:10,
-    name:'Chicken & Cheese Quesadilla', price:'on the house',
+    name:'Chicken & Cheese Quesadilla', price:'RM 22',
     desc:'Crisp pan-fried tortilla, chicken, cheese and sweet onion. Salsa and mayo for dipping.',
     img:'images/quesadilla.jpg' },
 
   { id:'mushroom-soup', cat:'light', prep:12,
-    name:'Creamy Mushroom Soup & Toast', price:'on the house',
+    name:'Creamy Mushroom Soup & Toast', price:'RM 16',
     desc:'Velvety mushroom soup with buttery toasted bread. Especially good after a long day of walking around.',
     img:'images/mushroom-soup.jpg' },
 
   { id:'wedges', cat:'light', prep:18,
-    name:'Golden Potato Wedges', price:'on the house',
+    name:'Golden Potato Wedges', price:'RM 13',
     desc:'Oven-baked wedges with paprika and garlic, plus a dipping sauce of your choosing.',
     img:'images/wedges.jpg' },
 
   /* ── IV · Midnight Cravings ─────────────────────────── */
   { id:'midnight-ramen', cat:'midnight', prep:12,
-    name:'Midnight Ramen', price:'1 hug',
+    name:'Midnight Ramen', price:'RM 28',
     desc:'Instant noodles, elevated — egg, mushrooms, vegetables, cheese, or whatever the fridge is willing to offer at this hour.',
     img:'images/midnight-ramen.jpg' },
 
   { id:'grilled-cheese', cat:'midnight', prep:8,
-    name:'The Midnight Grilled Cheese', price:'1 kiss',
+    name:'The Midnight Grilled Cheese', price:'RM 22',
     desc:'Buttery toasted bread, molten cheese, and a small bowl of tomato soup for dipping. Cut into triangles, obviously.',
     img:'images/grilled-cheese.jpg' },
 
   { id:'fried-rice', cat:'midnight', prep:12,
-    name:'Late-Night Fried Rice', price:'1 hug',
+    name:'Late-Night Fried Rice', price:'RM 22',
     desc:'Egg, chicken, garlic and spring onion, fried fresh the moment hunger strikes. Best eaten standing up.',
     img:'images/fried-rice.jpg' },
 
   { id:'snack-platter', cat:'midnight', prep:15,
-    name:'Movie Snack Platter', price:'2 hugs',
+    name:'Movie Snack Platter', price:'RM 28',
     desc:'Nuggets, fries, sausages and cheese sauce with a choice of dips. Built for sharing on the sofa, though no promises.',
     img:'images/snack-platter.jpg' },
 
   /* ── V · Desserts ───────────────────────────────────── */
   { id:'mug-cake', cat:'dessert', prep:5,
-    name:'Warm Chocolate Mug Cake', price:'1 kiss',
+    name:'Warm Chocolate Mug Cake', price:'RM 18',
     desc:'A small, warm chocolate cake made in five minutes flat. Vanilla ice cream melting into the middle.',
     img:'images/mug-cake.jpg' },
 
   { id:'choc-strawberries', cat:'dessert', prep:2,
-    name:'Chocolate-Covered Strawberries', price:'1 kiss',
+    name:'Chocolate-Covered Strawberries', price:'RM 25',
     desc:'Fresh strawberries dipped in dark chocolate and chilled until the shell snaps. Made ahead, so there is always some.',
     img:'images/choc-strawberries.jpg',
     flag:'Made ahead' },
 
   { id:'oreo-sundae', cat:'dessert', prep:3,
-    name:'Cookies & Cream Sundae', price:'on the house',
+    name:'Cookies & Cream Sundae', price:'RM 18',
     desc:'Vanilla ice cream, crushed Oreo, chocolate syrup, and rather more whipped cream than is strictly sensible.',
     img:'images/oreo-sundae.jpg' },
 
   /* ── VI · Drinks ────────────────────────────────────── */
   { id:'iced-latte', cat:'drinks', prep:4,
-    name:'Iced Latte', price:'free refills',
+    name:'Iced Latte', price:'RM 14',
     desc:'Espresso, cold milk, ice. The house standard, and the reason the espresso machine is on the counter.',
     img:'images/iced-latte.jpg' },
 
   { id:'hot-chocolate', cat:'drinks', prep:4,
-    name:'Hot Chocolate', price:'free refills',
+    name:'Hot Chocolate', price:'RM 15',
     desc:'Warm chocolate milk with marshmallows that sink, then resurface. Best held with both hands.',
     img:'images/hot-chocolate.jpg' },
 
   { id:'milo-dino', cat:'drinks', prep:3,
-    name:'Milo Dinosaur', price:'free refills',
+    name:'Milo Dinosaur', price:'RM 13',
     desc:'Cold Milo with a mountain of extra powder on top. A Malaysian institution, and non-negotiable.',
     img:'images/milo-dino.jpg' },
 
   { id:'honey-lemon', cat:'drinks', prep:3,
-    name:'Honey Lemon', price:'free refills',
+    name:'Honey Lemon', price:'RM 12',
     desc:'Fresh lemon and honey, served warm or over ice, depending entirely on your mood.',
     img:'images/honey-lemon.jpg' }
 ];
